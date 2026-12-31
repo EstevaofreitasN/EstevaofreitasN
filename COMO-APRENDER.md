@@ -1,6 +1,6 @@
 # Como recriar e aprender (passo a passo)
 
-Este guia é para o Estevão reproduzir os projetos aprendendo, sem só copiar e colar.
+Este guia é para o Estevão, formado pela ETEC em Informática e Informática para Internet, reproduzir os projetos aprendendo, sem só copiar e colar.
 
 ## Método em 5 passos
 
@@ -17,11 +17,13 @@ Este guia é para o Estevão reproduzir os projetos aprendendo, sem só copiar e
 3. `java-basico` — classe, método main e laços
 4. `php-basico` — variáveis e exibição na página
 5. `banco-dados-mysql` — tabelas, INSERT e SELECT
-6. `sistema-cadastro-web-php-mysql` — projeto de estudo avançado: juntar tudo por partes
+6. `jogo-memoria-tecnologia` — jogo com cartas, tempo e recorde
+7. `app-estudos-etec-pomodoro` — missões, foco, revisão espaçada e conquistas
+8. `sistema-cadastro-web-php-mysql` — projeto de estudo avançado: juntar tudo por partes
 
 ## Dicas
 
 - Erro na tela é normal: leia a mensagem, ache a linha e corrija uma coisa de cada vez.
-- Anote no caderno o que cada comando faz.
+- Anote o que cada comando faz.
 - Nunca coloque senha de verdade no GitHub.
-- Projeto de estudante: o objetivo é entender, não fingir que já domina tudo.
+- Projeto de estudo: o objetivo é entender e praticar, não fingir domínio total.
