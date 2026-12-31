@@ -6,7 +6,7 @@ Visão técnica dos projetos de **Estevão Freitas**, formado pela ETEC em Infor
 
 | Projeto | Tecnologias | Foco técnico |
 | --- | --- | --- |
-| Missão ETEC | HTML, CSS, JavaScript | Estado, persistência local, timer e regras de progresso |
+| [Minha Missão](https://estevaofreitasn.github.io/minha-missao/) | HTML, CSS, JavaScript | Missão personalizada, áreas da vida, estado, persistência local, timer e progresso |
 | Jogo da Memória de Tecnologia | HTML, CSS, JavaScript | Embaralhamento, eventos, níveis e recorde local |
 | Sistema de cadastro web | HTML, CSS, JavaScript, PHP, MySQL | Formulário, validação, PDO, prepared statements e hash de senha |
 | Página web | HTML, CSS, JavaScript | Estrutura, apresentação e interação |
@@ -26,7 +26,7 @@ Cada repositório documenta:
 
 ## Execução
 
-- Projetos web sem back-end: abrir `index.html` no navegador.
+- Projetos web sem back-end: abrir `index.html` no navegador ou usar o link publicado.
 - PHP: executar `php -S localhost:8000` na pasta do projeto.
 - MySQL: executar os scripts `.sql` em um cliente MySQL.
 - Java: compilar com `javac` e executar a classe principal.
