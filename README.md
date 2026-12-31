@@ -1,27 +1,26 @@
-# Olá, eu sou Estevão Freitas 👋
+# Estevão Freitas
 
 **Formado pela ETEC em Informática e Informática para Internet** · Praia Grande, SP
 
-Construí minha base em programação na ETEC e sigo praticando com projetos simples, práticos e explicáveis. Este GitHub reúne projetos feitos na ETEC e projetos de estudo para reproduzir aprendendo.
+Portfólio de projetos em desenvolvimento web, programação e banco de dados, com documentação técnica de estrutura, funcionamento e execução.
 
-## Tecnologias
+## Competências técnicas
 
-- **Web:** HTML, CSS e JavaScript
+- **Front-end:** HTML, CSS e JavaScript
 - **Back-end:** PHP e Java
 - **Programação:** C++
 - **Banco de dados:** SQL e MySQL
+- **Práticas:** formulários, validação, persistência no navegador, prepared statements e hash de senha
 
 ## Projetos em destaque
 
-- [🎯 Missão ETEC — aplicativo web de estudos](https://github.com/EstevaofreitasN/app-estudos-etec-pomodoro) — missões diárias, foco Pomodoro, revisão espaçada, conquistas e progresso salvo no navegador
-- [🧠 Jogo da Memória de Tecnologia](https://github.com/EstevaofreitasN/jogo-memoria-tecnologia) — jogo em HTML, CSS e JavaScript com tempo, níveis e recorde
-- [Sistema de cadastro web com PHP e MySQL](https://github.com/EstevaofreitasN/sistema-cadastro-web-php-mysql) — **projeto de estudo avançado** para reproduzir aprendendo, passo a passo
-- [Página web com HTML, CSS e JavaScript](https://github.com/EstevaofreitasN/pagina-web-html-css-javascript)
-- [Banco de dados MySQL](https://github.com/EstevaofreitasN/banco-dados-mysql)
-- [Java básico](https://github.com/EstevaofreitasN/java-basico) · [PHP básico](https://github.com/EstevaofreitasN/php-basico) · [C++ básico](https://github.com/EstevaofreitasN/cpp-basico)
+- [🎯 Missão ETEC — aplicativo web de produtividade](https://github.com/EstevaofreitasN/app-estudos-etec-pomodoro) — missões diárias, foco Pomodoro, revisão espaçada, conquistas e persistência local
+- [🧠 Jogo da Memória de Tecnologia](https://github.com/EstevaofreitasN/jogo-memoria-tecnologia) — jogo web com tempo, jogadas, níveis e recorde local
+- [Sistema de cadastro web com PHP e MySQL](https://github.com/EstevaofreitasN/sistema-cadastro-web-php-mysql) — formulário, validação, PDO, prepared statements e `password_hash`
+- [Página web com HTML, CSS e JavaScript](https://github.com/EstevaofreitasN/pagina-web-html-css-javascript) — estrutura, apresentação e interação
+- [Banco de dados MySQL](https://github.com/EstevaofreitasN/banco-dados-mysql) — modelagem, inserção e consultas SQL
+- [Java](https://github.com/EstevaofreitasN/java-basico) · [PHP](https://github.com/EstevaofreitasN/php-basico) · [C++](https://github.com/EstevaofreitasN/cpp-basico) — projetos de programação com documentação de execução
 
-## Como aprender comigo
+## Documentação
 
-Veja o arquivo [COMO-APRENDER.md](https://github.com/EstevaofreitasN/EstevaofreitasN/blob/main/COMO-APRENDER.md): ele explica como recriar cada projeto por partes, sem pular etapas.
-
-> Projetos feitos na ETEC e projetos de estudo, feitos para aprender e praticar. Um passo de cada vez. 🚀
+Cada repositório apresenta objetivo, tecnologias, estrutura de arquivos, funcionamento e instruções de execução. Visão geral em [DOCUMENTACAO.md](https://github.com/EstevaofreitasN/EstevaofreitasN/blob/main/DOCUMENTACAO.md).
